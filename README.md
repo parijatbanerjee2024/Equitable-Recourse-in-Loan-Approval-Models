@@ -52,8 +52,7 @@ Both datasets are public and are downloaded by the notebooks themselves.
   for the predictive accuracy of probability of default of credit card clients.
   *Expert Systems with Applications*, 36(2), 2473-2480.
 - **Statlog German Credit** (1,000 applicants, 20 features). Hofmann, H. (1994),
-  UCI Machine Learning Repository, dataset 144. Read here from a mirrored CSV
-  that keeps the documented column names.
+  UCI Machine Learning Repository, dataset 144.
 
 One caveat carries through the German results. Attribute 9 codes sex and
 marital status in a single variable and has no category for a single woman, so
