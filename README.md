@@ -17,34 +17,21 @@ recourse is generated rather than by touching the classifier.
 
 ## Notebooks
 
-| Notebook | What it does | Runtime |
+| Notebook | What it does 
 | --- | --- | --- |
-| `01_data_and_models.ipynb` | Loads both datasets, fits the three classifiers, reports AUC, F1, Brier score and rejection rate | 5 min |
-| `02_cost_audit_taiwan.ipynb` | Recourse cost by sex, marital status and education, then the same gap with risk factors controlled | 25 min |
-| `03_feasibility_taiwan.ipynb` | Coverage under a bounded recourse budget, swept from 2 to 50 MAD units | 30 min |
-| `04_stability_taiwan.ipynb` | Invalidation of issued recourse under ten bootstrap refits | 20 min |
-| `05_fair_generation_taiwan.ipynb` | Penalized generation, swept over the penalty weight | 20 min |
-| `06_ablation_taiwan.ipynb` | Four conditions separating targeting from extra computation | 15 min |
-| `07_german_replication.ipynb` | Cost audit and stability on German Credit | 15 min |
+| `01_data_and_models.ipynb` | Loads both datasets, fits the three classifiers, reports AUC, F1, Brier score and rejection rate 
+| `02_cost_audit_taiwan.ipynb` | Recourse cost by sex, marital status and education, then the same gap with risk factors controlled 
+| `03_feasibility_taiwan.ipynb` | Coverage under a bounded recourse budget, swept from 2 to 50 MAD units 
+| `04_stability_taiwan.ipynb` | Invalidation of issued recourse under ten bootstrap refits 
+| `05_fair_generation_taiwan.ipynb` | Penalized generation, swept over the penalty weight 
+| `06_ablation_taiwan.ipynb` | Four conditions separating targeting from extra computation 
+| `07_german_replication.ipynb` | Cost audit and stability on German Credit 
 
 Each notebook is self-contained: it loads its own data, fits its own models and
 defines its own generator, so they can be run in any order or on their own.
 Setup code is therefore repeated across notebooks by design.
 
-Runtimes are rough, measured on a four-core CPU machine. Colab's free runtime
-is slower, roughly by half again. No GPU is used.
-
 ## Running them
-
-Upload a notebook to Google Colab and run all cells. Nothing needs editing;
-the Taiwanese data is downloaded from the UCI archive at the top of each
-notebook that uses it, and `xlrd` is installed in the first cell because Colab
-does not ship it.
-
-Locally:
-
-    pip install -r requirements.txt
-    jupyter notebook
 
 Each notebook writes its results to CSV and its figure to PNG in the working
 directory.
@@ -72,5 +59,4 @@ direction rather than magnitude.
 The seed is 42 throughout, splits are stratified on outcome and the protected
 attribute, and the counterfactual search is seeded per applicant. Figures and
 coefficients reproduce; the search is stochastic, so individual costs move by a
-small amount between runs and group-level effect sizes are stable to about the
-second decimal.
+small amount between runs and group-level effect sizes are stable.
