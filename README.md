@@ -18,13 +18,19 @@ recourse is generated rather than by touching the classifier.
 ## Notebooks
 
 | Notebook | What it does 
-| --- | --- | --- |
+
 | `01_data_and_models.ipynb` | Loads both datasets, fits the three classifiers, reports AUC, F1, Brier score and rejection rate 
+
 | `02_cost_audit_taiwan.ipynb` | Recourse cost by sex, marital status and education, then the same gap with risk factors controlled 
+
 | `03_feasibility_taiwan.ipynb` | Coverage under a bounded recourse budget, swept from 2 to 50 MAD units 
+
 | `04_stability_taiwan.ipynb` | Invalidation of issued recourse under ten bootstrap refits 
+
 | `05_fair_generation_taiwan.ipynb` | Penalized generation, swept over the penalty weight 
+
 | `06_ablation_taiwan.ipynb` | Four conditions separating targeting from extra computation 
+
 | `07_german_replication.ipynb` | Cost audit and stability on German Credit 
 
 Each notebook is self-contained: it loads its own data, fits its own models and
